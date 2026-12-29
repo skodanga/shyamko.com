@@ -504,46 +504,27 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
-  font-weight: 800;
-  font-size: 1rem;
-  letter-spacing: 0.03em;
+  padding: 7px;
+  overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-.company-badge svg {
-  width: 26px;
-  height: 26px;
+.company-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
-.badge-polar {
-  background: linear-gradient(135deg, #0c4a6e, #0284c7);
-  color: #e0f2fe;
+.logo-light {
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
-.badge-ce {
-  background: linear-gradient(135deg, #1e3a8a, #2563eb);
-  color: #dbeafe;
-}
-
-.badge-relay {
-  background: linear-gradient(135deg, #065f46, #10b981);
-  color: #d1fae5;
-}
-
-.badge-petal {
-  background: linear-gradient(135deg, #5b21b6, #8b5cf6);
-  color: #ede9fe;
-}
-
-.badge-gs {
-  background: linear-gradient(135deg, #1e293b, #475569);
-  color: #f1f5f9;
-}
-
-.badge-c1 {
-  background: linear-gradient(135deg, #7f1d1d, #dc2626);
-  color: #fee2e2;
+.logo-dark {
+  background: #0b111d;
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 
 .exp-company-meta {
@@ -650,7 +631,7 @@ a {
 
 /* Footer */
 .site-footer {
-  padding: 28px 0 40px;
+  padding: 28px 0 88px;
   border-top: 1px solid rgba(255, 255, 255, 0.09);
   background: rgba(7, 11, 18, 0.72);
   backdrop-filter: blur(12px);
@@ -747,7 +728,7 @@ a {
     display: inline-flex;
   }
 
-  /* Keep bubble centered and fully visible above the silhouette on mobile */
+  /* Keep bubble centered and point its arrow toward the silhouette on mobile */
   .silhouette-anchor {
     left: 50%;
     bottom: 14%;
@@ -755,6 +736,10 @@ a {
 
   .speech-bubble {
     width: min(330px, calc(100vw - 32px));
+  }
+
+  .speech-bubble::after {
+    left: 72%;
   }
 
   .glass-card {
